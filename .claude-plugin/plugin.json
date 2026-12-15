@@ -1,0 +1,10 @@
+{
+  "name": "hosai",
+  "version": "0.1.0",
+  "description": "Publish prototypes to Hosai for review: the publish-for-review skill plus the Hosai MCP server.",
+  "author": { "name": "Hosai", "url": "https://hosai.app" },
+  "homepage": "https://hosai.app",
+  "repository": "https://github.com/hosai-app/skills",
+  "license": "MIT",
+  "keywords": ["prototype", "review", "feedback", "design", "mcp"]
+}

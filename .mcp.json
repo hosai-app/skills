@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "hosai": { "type": "http", "url": "https://app.hosai.app/api/mcp" }
+  }
+}

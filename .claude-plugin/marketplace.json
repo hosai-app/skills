@@ -1,0 +1,17 @@
+{
+  "name": "hosai",
+  "owner": {
+    "name": "Hosai",
+    "url": "https://hosai.app"
+  },
+  "metadata": {
+    "description": "Free agent skills for reviewing prototypes on Hosai."
+  },
+  "plugins": [
+    {
+      "name": "hosai",
+      "source": "./",
+      "description": "Publish prototypes to Hosai for review: the publish-for-review skill plus the Hosai MCP server."
+    }
+  ]
+}
