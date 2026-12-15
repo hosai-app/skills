@@ -6,7 +6,7 @@ Free agent skills for [Hosai](https://hosai.app), where teams review prototypes 
 | --- | --- |
 | [publish-for-review](skills/publish-for-review/SKILL.md) | Makes a prototype reviewable (stable element ids, every state reachable by URL hash, realistic data, design notes), publishes it to Hosai and works through the feedback. |
 
-Ask your agent to "send it to Hosai" or "publish this for review" once it's installed.
+Once it's installed, ask your agent to "publish it to Hosai".
 
 ## Install
 
