@@ -1,6 +1,6 @@
 ---
 name: publish-for-review
-description: Use when the user wants feedback on a prototype, mockup or screen you built, such as "publish it to Hosai", "publish this for review", "get feedback on this", "share it with the team" or "put it on Hosai". Makes the prototype reviewable (stable element ids, every state reachable by URL hash, realistic data, design notes), then publishes it to Hosai, where reviewers comment on the exact element and state. Later turns read the comments, publish the next version and resolve the threads.
+description: Use when the user wants feedback on a prototype, mockup or screen you built, such as "publish it to Hosai", "publish this for review", "get feedback on this" or "share it with the team". Makes the prototype reviewable (stable element ids, every state reachable by URL hash, realistic data, design notes), then publishes it to Hosai, where reviewers comment on the exact element and state. Later turns read the comments, publish the next version and resolve the threads.
 ---
 
 # Publish for review
