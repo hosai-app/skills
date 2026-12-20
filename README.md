@@ -5,12 +5,13 @@ Free agent skills for [Hosai](https://hosai.app), where teams review prototypes 
 | Skill | What it does |
 | --- | --- |
 | [publish-for-review](skills/publish-for-review/SKILL.md) | Makes a prototype reviewable (stable element ids, every state reachable by URL hash, realistic data, design notes), publishes it to Hosai and works through the feedback. |
+| [taste-xray](skills/taste-xray/SKILL.md) | Reviews your app, site or prototype for design consistency the way a design lead would: works out your house style from what you already shipped, publishes the screens that break it to Hosai and pins taste suggestions. The ones your team approves become rules every assistant reads with `get_rules`. |
 
-Once it's installed, ask your agent to "publish it to Hosai".
+Once it's installed, ask your agent to "publish it to Hosai", or to "run a Taste X-ray on our app".
 
 ## Install
 
-The skill calls the Hosai MCP server (`https://app.hosai.app/api/mcp`, Streamable HTTP, OAuth). Sign-in opens in your browser on the first call and the account is free.
+The skills call the Hosai MCP server (`https://app.hosai.app/api/mcp`, Streamable HTTP, OAuth). Sign-in opens in your browser on the first call and the account is free.
 
 ### Claude Code: plugin (skill and MCP server together)
 
@@ -45,7 +46,7 @@ For Cursor, VS Code, Windsurf, ChatGPT and others, follow the setup guide at [do
 
 ### By hand
 
-Copy `skills/publish-for-review/` into your agent's skills folder, such as `~/.claude/skills/` for Claude Code or `.agents/skills/` in a project, and add the MCP server as shown above.
+Copy `skills/publish-for-review/` and `skills/taste-xray/` (with its `references/` folder) into your agent's skills folder, such as `~/.claude/skills/` for Claude Code or `.agents/skills/` in a project, and add the MCP server as shown above.
 
 ## License
 
