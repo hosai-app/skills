@@ -11,7 +11,7 @@ Once it's installed, ask your agent to "publish it to Hosai", or to "run a Taste
 
 ## Install
 
-The skill calls the Hosai MCP server (`https://app.hosai.app/api/mcp`, Streamable HTTP, OAuth). Sign-in opens in your browser on the first call and the account is free.
+The skills call the Hosai MCP server (`https://app.hosai.app/api/mcp`, Streamable HTTP, OAuth). Sign-in opens in your browser on the first call and the account is free.
 
 ### Claude Code: plugin (skill and MCP server together)
 
@@ -46,7 +46,7 @@ For Cursor, VS Code, Windsurf, ChatGPT and others, follow the setup guide at [do
 
 ### By hand
 
-Copy `skills/publish-for-review/` into your agent's skills folder, such as `~/.claude/skills/` for Claude Code or `.agents/skills/` in a project, and add the MCP server as shown above.
+Copy `skills/publish-for-review/` and `skills/taste-xray/` (with its `references/` folder) into your agent's skills folder, such as `~/.claude/skills/` for Claude Code or `.agents/skills/` in a project, and add the MCP server as shown above.
 
 ## License
 

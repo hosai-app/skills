@@ -15,7 +15,7 @@ Use `get_prototype` and `get_files` to read it. Don't upload it again: add the s
 
 ## From a live website
 
-Only with a browser tool. For each page: load it, wait for it to settle, save the rendered HTML with its CSS, fonts and images as a static site (rewrite asset URLs to relative paths), then upload the folder with `start_upload` and publish it with one state per page. Leave out pages behind a sign-in unless the user is signed in and asks for them. Without a browser tool, ask for the codebase instead.
+Only with a browser tool. For each page: load it, wait for it to settle, save the rendered HTML with its CSS, fonts and images as a static site (rewrite asset URLs to relative paths), then upload the folder with `start_upload` and publish it with one state per page. Leave out pages behind a sign-in unless the user is signed in and asks for them. Before uploading, go through each saved page: remove secrets (API keys, tokens, session ids in URLs or scripts) and replace real customer or personal data (names, emails, amounts, addresses) with stand-in data that looks real, as you would for the codebase. If a page can't be cleaned, leave it out and say so. Without a browser tool, ask for the codebase instead.
 
 ## One HTML file
 
